@@ -26,7 +26,7 @@ class Book extends LibraryItem {
     this.pages = pages;
   }
   getDescription(){
-    return `${this.title} (${this.year}) by ${this.author}, ${this.pages} pages.`
+    return `${this.title} (${this.year}) by ${this.author}, ${this.pages} pages`
   }
 }
 

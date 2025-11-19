@@ -19,7 +19,7 @@
       "LiItTe4": 1,
       "LiItTe5": 1,
       "LiItTe6": 1,
-      "LiItTe7": 0,
+      "LiItTe7": 1,
       "LiItTe8": 1,
       "LiItTe9": 1,
       "LiItTe10": 1,
@@ -98,7 +98,7 @@
   },
   "humanReadable": {
     "Shapes Tests": "10/10",
-    "finalTestScore": "FINAL SCORE: 28/29",
-    "Library Items Tests": "18/19"
+    "finalTestScore": "FINAL SCORE: 29/29",
+    "Library Items Tests": "19/19"
   }
 }
